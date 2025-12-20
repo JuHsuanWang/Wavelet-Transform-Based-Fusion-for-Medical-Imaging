@@ -2,7 +2,7 @@
 
 A CT/MRI image fusion system using Discrete Wavelet Transform (DWT), developed as a final project for Time-Frequency Analysis course.
 
-![Demo](docs/demo.png)
+![User Interface](docs/demo.png)
 
 ## Features
 
@@ -39,8 +39,8 @@ PyWavelets
 ## Installation
 
 ```bash
-git clone https://github.com/JuHsuanWang/CT-MRI-Fusion.git
-cd CT-MRI-Fusion
+git clone https://github.com/JuHsuanWang/Wavelet-Transform-Based-Fusion-for-Medical-Imaging.git
+cd Medical_Images_Fusion
 pip install -r requirements.txt
 ```
 
